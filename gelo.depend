@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1796852963 source:c:\belajar c++\gelo\cpp.cpp
+	"header.h"
+
+1795698164 c:\belajar c++\gelo\header.h
+	<iostream>
+	<string>
+
+1795698166 source:c:\belajar c++\gelo\main.cpp
+	"header.h"
+
